@@ -77,6 +77,21 @@ cargo test
 cargo run
 ```
 
+## Using with OpenCode
+
+1. Click the tray icon, open the model selector, and choose **Add Model Folder…**.
+2. Select a model and press **Play**. Wait until status reads **Running · http://127.0.0.1:12345/v1**.
+3. Open the **OpenCode** panel in the popover and either:
+   - click **Write to OpenCode Config** while the model is running, or
+   - click **Copy OpenCode Configuration** and paste it into `%USERPROFILE%\.config\opencode\opencode.jsonc`.
+4. Restart OpenCode and select `localstarter/local`.
+
+## Limitations
+
+- Text models only (no vision projectors or embeddings)
+- One running model at a time
+- Loopback-only (`127.0.0.1`) — no LAN access, chat UI, model downloader, or auto-updater
+
 ## Data Paths
 
 - **Settings:** `%APPDATA%\LocalStarter\settings.json`
@@ -85,6 +100,8 @@ cargo run
 - **OpenCode Undo State:** `%APPDATA%\LocalStarter\opencode-integration.json`
 - **OpenCode Config:** `%USERPROFILE%\.config\opencode\opencode.json(c)`
 
-## License
+## License & Third-Party Notices
 
-MIT License with No-Anthropic / No-Claude restriction — see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for details.
+Licensed under the MIT License with a **No-Anthropic / No-Claude restriction** — see [LICENSE](LICENSE). Because of that additional restriction, it is not an OSI-approved open-source license.
+
+Third-party helper, library, and tool notices are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
