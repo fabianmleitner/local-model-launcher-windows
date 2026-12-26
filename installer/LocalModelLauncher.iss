@@ -33,6 +33,8 @@ Name: "autostart"; Description: "Launch {#MyAppName} automatically at Windows si
 
 [Files]
 Source: "..\dist\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\LICENSE"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\THIRD_PARTY_NOTICES.md"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\scripts\bootstrap-llama.ps1"; DestDir: "{app}\scripts"; Flags: ignoreversion
 #ifdef BUNDLE_LLAMA
 Source: "..\dist\helpers\llama\*"; DestDir: "{app}\helpers\llama"; Flags: ignoreversion recursesubdirs createallsubdirs skipifsourcedoesntexist

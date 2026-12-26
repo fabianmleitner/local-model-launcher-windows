@@ -87,4 +87,4 @@ cargo run
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+MIT License with No-Anthropic / No-Claude restriction — see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for details.
