@@ -1,6 +1,6 @@
 # Third-party notices
 
-Local Model Launcher is licensed under the MIT License (see `LICENSE`). The notices below cover third-party engine helpers, libraries, icons, and packaging tools used by this project.
+Local Model Launcher is licensed under the MIT License with a No-Anthropic / No-Claude restriction (see `LICENSE`). The notices below cover third-party engine helpers, libraries, icons, and packaging tools used by this project.
 
 ## llama.cpp — GGUF helper
 
